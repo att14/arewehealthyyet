@@ -1,34 +1,99 @@
 {
-  "generatedAt": "2026-11-30T18:25:12.923Z",
+  "generatedAt": "2026-12-01T00:56:33.651Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-11-30T18:25:12.941Z",
-      "lastSuccessAt": "2026-11-30T18:25:12.941Z",
+      "fetchedAt": "2026-12-01T00:56:33.665Z",
+      "lastSuccessAt": "2026-12-01T00:56:33.665Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-11-30T18:25:12.943Z",
+      "fetchedAt": "2026-12-01T00:56:33.666Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
   },
   "recalls": [
     {
+      "id": "openfda-H-0223-2027",
+      "source": "openfda",
+      "firm": "Frutas y Hortalizas del Sur S.A.",
+      "product": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+      "reason": "Potential E. coli O145:H28 Contamination",
+      "classification": "Class I",
+      "foodRaw": "Great Value Organic Blueberries, Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11213. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+      "foodCategory": "Fruits",
+      "foodGroup": "Plants",
+      "states": [
+        "Nationwide"
+      ],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0222-2027",
+      "source": "openfda",
+      "firm": "Eros Apothecary",
+      "product": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390",
+      "reason": "Undeclared tadalafil",
+      "classification": "Class I",
+      "foodRaw": "Candy Power for Man, organic honey, 60 pieces. Packaged in factory-sealed cardboard retail box containing 60 pieces. The 60-piece box contains 10 smaller boxes of 6 candies each. Net weight: 300 g. UPC/Barcode: 5285002251390",
+      "foodCategory": "Oils-sugars",
+      "foodGroup": "Plants",
+      "states": [],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0224-2027",
+      "source": "openfda",
+      "firm": "Frutas y Hortalizas del Sur S.A.",
+      "product": "Great Value Organic Triple Berry Blend. Strawberries, Blackberries, Blueberries. Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11226. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+      "reason": "Potential E. coli O145:H28 Contamination",
+      "classification": "Class I",
+      "foodRaw": "Great Value Organic Triple Berry Blend. Strawberries, Blackberries, Blueberries. Net Wt 10 OZ (283 g), Keep Frozen. UPC 78742-11226. Resealable Bag. Distributed by: Walmart Inc, Bentonville, AR 72716. 5 bags per shipping case.",
+      "foodCategory": "Fruits",
+      "foodGroup": "Plants",
+      "states": [
+        "Nationwide"
+      ],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0211-2027",
+      "source": "openfda",
+      "firm": "Ever Fresh Fruit Company LLC",
+      "product": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC. Ingredients: Water, Sugar, Brown Sugar, Natural and Artificial Flavor, Modified Food Starch, Salt, Citric Acid, Potassium Sorbate (preservative), Sodium Benzoate (preservative). Allergens: Milk. 35855 SE Kelso Road, Boring, Oregon 97009",
+      "reason": "undeclared sesame.",
+      "classification": "Class I",
+      "foodRaw": "Ever Fresh Fruit Co. Salted Caramel Popcorn Base, Item FCPB1861. Product is refrigerated, packaged in 5-gallon plastic pail, NET WT 50 LBS. No UPC. Ingredients: Water, Sugar, Brown Sugar, Natural and Artificial Flavor, Modified Food Starch, Salt, Citric Acid, Potassium Sorbate (preservative), Sodium Benzoate (preservative). Allergens: Milk. 35855 SE Kelso Road, Boring, Oregon 97009",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Oregon"
+      ],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-",
       "source": "openfda",
-      "firm": "SUPPLX.com",
-      "product": "Branch Manager, Dietary Supplement for Men 18+, packaged in single capsule blister card, 24 individual blister cards per retail box; UPC 672713228585. Labeled serving size: one capsule; proprietary blend 1600 mg; directions state one capsule 20 minutes before sexual activity",
-      "reason": "FDA laboratory analysis confirmed that the product contains yohimbine that is not declared on the product labels.",
+      "firm": "Shanghai Sanniu Food Co., Ltd",
+      "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+      "reason": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
       "classification": "Not Yet Classified",
-      "foodRaw": "Branch Manager, Dietary Supplement for Men 18+, packaged in single capsule blister card, 24 individual blister cards per retail box; UPC 672713228585. Labeled serving size: one capsule; proprietary blend 1600 mg; directions state one capsule 20 minutes before sexual activity",
-      "foodCategory": "Other",
-      "foodGroup": "Other",
+      "foodRaw": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
+      "foodCategory": "Seeded Vegetables",
+      "foodGroup": "Plants",
       "states": [
-        "Florida"
+        "California",
+        "Illinois",
+        "Massachusetts",
+        "New York"
       ],
-      "date": "2026-11-18",
+      "date": "2026-11-25",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -229,22 +294,6 @@
         "Nationwide"
       ],
       "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0016-2027",
-      "source": "openfda",
-      "firm": "A&P CREATIONS",
-      "product": "X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.",
-      "reason": "Product contains undeclared Sildenafil and Tadalafil.",
-      "classification": "Class I",
-      "foodRaw": "X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.",
-      "foodCategory": "Other",
-      "foodGroup": "Other",
-      "states": [
-        "Nationwide"
-      ],
-      "date": "2026-10-14",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1196,6 +1245,60 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-0218-2027",
+      "source": "openfda",
+      "firm": "Smith Teamaker, LLC",
+      "product": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are Lullaby Blend No. 40 Lullaby; 10 sachets are No. 54 Golden Lights; 10 sachets are No. 15 Sooth Sayer). Case: 6 (30-ct cartons), Net wt. per case: 0.97lb. Item #68028. Carton UPC 850008925955. Case UPC 10850008925952 No. 40 Lullaby is caffeine free tea. Ingredients: Organic Chamomile, ",
+      "reason": "Tea products containing Ashwagandha (an unsafe food additive).",
+      "classification": "Class II",
+      "foodRaw": "Smith Teamaker Wellness Tea Assortment. Each carton consists of 30 sachets - NET WT 2.57 OZ (73 G) (10 sachets are Lullaby Blend No. 40 Lullaby; 10 sachets are No. 54 Golden Lights; 10 sachets are No. 15 Sooth Sayer). Case: 6 (30-ct cartons), Net wt. per case: 0.97lb. Item #68028. Carton UPC 850008925955. Case UPC 10850008925952 No. 40 Lullaby is caffeine free tea. Ingredients: Organic Chamomile, ",
+      "foodCategory": "Other",
+      "foodGroup": "Other",
+      "states": [
+        "Nationwide"
+      ],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0210-2027",
+      "source": "openfda",
+      "firm": "Vitamin Cottage Natural Foods Market, Inc",
+      "product": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228",
+      "reason": "Product may contain glass fragments approximately 5 mm in diameter.",
+      "classification": "Class II",
+      "foodRaw": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag. UPC - 000080112600 Shelf stable. Packaged by Vitamin Cottage Natural Food Markets, Inc. Lakewood, CO 80228",
+      "foodCategory": "Grains-beans",
+      "foodGroup": "Plants",
+      "states": [
+        "Arizona",
+        "Arkansas",
+        "Colorado",
+        "Idaho",
+        "Iowa",
+        "Kansas",
+        "Louisiana",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Montana",
+        "Nebraska",
+        "Nevada",
+        "New Mexico",
+        "North Dakota",
+        "Oklahoma",
+        "Oregon",
+        "South Dakota",
+        "Texas",
+        "Utah",
+        "Washington",
+        "Wisconsin",
+        "Wyoming"
+      ],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-0203-2027",
       "source": "openfda",
       "firm": "Breath of Fresh Air PDX LLC",
@@ -1260,59 +1363,6 @@
         "Rhode Island"
       ],
       "date": "2026-11-18",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0189-2027",
-      "source": "openfda",
-      "firm": "Crystal Temptations",
-      "product": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
-      "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
-      "classification": "Class II",
-      "foodRaw": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "Arizona",
-        "California",
-        "Connecticut",
-        "Georgia",
-        "Indiana",
-        "Massachusetts",
-        "Nevada",
-        "New Jersey",
-        "North Carolina",
-        "Ohio",
-        "Texas",
-        "Virginia",
-        "Wyoming"
-      ],
-      "date": "2026-11-11",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0178-2027",
-      "source": "openfda",
-      "firm": "Prosperity Organic Foods Inc",
-      "product": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
-      "reason": "Product recalled due to yeast, mold, and E. coli.",
-      "classification": "Class II",
-      "foodRaw": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Connecticut",
-        "Florida",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Iowa",
-        "Maryland",
-        "New Hampshire",
-        "New Jersey",
-        "Wisconsin"
-      ],
-      "date": "2026-11-04",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1508,28 +1558,6 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-0150-2027",
-      "source": "openfda",
-      "firm": "El Ruisenor De Mexico, Inc.",
-      "product": "Dried Diced Pineapple; packaged in 1lb, 5lb, 44lb clear plastic units. No UPC",
-      "reason": "undeclared allergen ingredient (Sulfites)",
-      "classification": "Class II",
-      "foodRaw": "Dried Diced Pineapple; packaged in 1lb, 5lb, 44lb clear plastic units. No UPC",
-      "foodCategory": "Fruits",
-      "foodGroup": "Plants",
-      "states": [
-        "California",
-        "Hawaii",
-        "Illinois",
-        "Kansas",
-        "Nevada",
-        "Oregon",
-        "Washington"
-      ],
-      "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
       "id": "openfda-H-0094-2027",
       "source": "openfda",
       "firm": "Stewart's Shops Corp.",
@@ -1564,23 +1592,6 @@
         "Maryland",
         "Ohio",
         "Tennessee"
-      ],
-      "date": "2026-10-21",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0091-2027",
-      "source": "openfda",
-      "firm": "DARING FOODS INC",
-      "product": "Made From Plants; Daring; Plant Steak Bites; Ready in 4 Mins Microwaveable Pouch; UPC: 86001124319",
-      "reason": "defective packaging; packaging can rupture/explode during cooking.",
-      "classification": "Class II",
-      "foodRaw": "Made From Plants; Daring; Plant Steak Bites; Ready in 4 Mins Microwaveable Pouch; UPC: 86001124319",
-      "foodCategory": "Beef",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Florida",
-        "North Carolina"
       ],
       "date": "2026-10-21",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -1873,22 +1884,6 @@
         "New Jersey",
         "New York",
         "Pennsylvania"
-      ],
-      "date": "2026-08-05",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1190-2026",
-      "source": "openfda",
-      "firm": "Mellish Island Corp",
-      "product": "Mellish Island Super Skin; Dietary Supplement; 60 Capsules, 2 per day; Distributed by Mellish Island Corp. UPC: 8 58792 00332 3",
-      "reason": "Firm's finished product label does not declare the source of marine collagen which was determined to be fish.",
-      "classification": "Class II",
-      "foodRaw": "Mellish Island Super Skin; Dietary Supplement; 60 Capsules, 2 per day; Distributed by Mellish Island Corp. UPC: 8 58792 00332 3",
-      "foodCategory": "Other",
-      "foodGroup": "Other",
-      "states": [
-        "Nationwide"
       ],
       "date": "2026-08-05",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
