@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T18:29:30.917Z",
+  "generatedAt": "2026-12-04T01:09:38.068Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-03T18:29:30.936Z",
-      "lastSuccessAt": "2026-12-03T18:29:30.936Z",
+      "fetchedAt": "2026-12-04T01:09:38.088Z",
+      "lastSuccessAt": "2026-12-04T01:09:38.088Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-03T18:29:30.937Z",
+      "fetchedAt": "2026-12-04T01:09:38.089Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
@@ -1229,22 +1229,6 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-1189-2026",
-      "source": "openfda",
-      "firm": "Nelson & Isa Lacteos LLC",
-      "product": "Requeson (soft ricotta) 1 lb. packed into a clear clamshell package with no labeling information. \"Requeson\" is handwritten in black marker on the top lid of the clamshell package. No lot code or UPC.",
-      "reason": "Products may be contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Requeson (soft ricotta) 1 lb. packed into a clear clamshell package with no labeling information. \"Requeson\" is handwritten in black marker on the top lid of the clamshell package. No lot code or UPC.",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "New York"
-      ],
-      "date": "2026-08-05",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
       "id": "openfda-H-0218-2027",
       "source": "openfda",
       "firm": "Smith Teamaker, LLC",
@@ -1363,6 +1347,59 @@
         "Rhode Island"
       ],
       "date": "2026-11-18",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0189-2027",
+      "source": "openfda",
+      "firm": "Crystal Temptations",
+      "product": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
+      "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
+      "classification": "Class II",
+      "foodRaw": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "Arizona",
+        "California",
+        "Connecticut",
+        "Georgia",
+        "Indiana",
+        "Massachusetts",
+        "Nevada",
+        "New Jersey",
+        "North Carolina",
+        "Ohio",
+        "Texas",
+        "Virginia",
+        "Wyoming"
+      ],
+      "date": "2026-11-11",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0178-2027",
+      "source": "openfda",
+      "firm": "Prosperity Organic Foods Inc",
+      "product": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
+      "reason": "Product recalled due to yeast, mold, and E. coli.",
+      "classification": "Class II",
+      "foodRaw": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Connecticut",
+        "Florida",
+        "Georgia",
+        "Illinois",
+        "Indiana",
+        "Iowa",
+        "Maryland",
+        "New Hampshire",
+        "New Jersey",
+        "Wisconsin"
+      ],
+      "date": "2026-11-04",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1866,26 +1903,6 @@
         "Wisconsin"
       ],
       "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1191-2026",
-      "source": "openfda",
-      "firm": "Galliker Dairy Co, Inc.",
-      "product": "DQ Chocolate Reduced Fat Ice Cream Mix, 5 GAL (18.9L). Keep refrigerated.",
-      "reason": "Foreign material found in product (identified as metal shavings)",
-      "classification": "Class II",
-      "foodRaw": "DQ Chocolate Reduced Fat Ice Cream Mix, 5 GAL (18.9L). Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Delaware",
-        "Maryland",
-        "New Jersey",
-        "New York",
-        "Pennsylvania"
-      ],
-      "date": "2026-08-05",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
