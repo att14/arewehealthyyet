@@ -1,20 +1,53 @@
 {
-  "generatedAt": "2026-12-07T18:23:53.021Z",
+  "generatedAt": "2026-12-08T00:39:00.736Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-07T18:23:53.039Z",
-      "lastSuccessAt": "2026-12-07T18:23:53.039Z",
+      "fetchedAt": "2026-12-08T00:39:00.756Z",
+      "lastSuccessAt": "2026-12-08T00:39:00.756Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-07T18:23:53.040Z",
+      "fetchedAt": "2026-12-08T00:39:00.757Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
   },
   "recalls": [
+    {
+      "id": "openfda-H-0232-2027",
+      "source": "openfda",
+      "firm": "NATURAL FOOD INGREDIENTS INC",
+      "product": "Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 92878; NO UPC",
+      "reason": "Organic Date Powder positive for Salmonella",
+      "classification": "Class I",
+      "foodRaw": "Organic Fine Date Powder; Bulk packaging generic brown cardboard box; White generic label; Natural Food Ingredients Inc., Corona, CA 92878; NO UPC",
+      "foodCategory": "Fruits",
+      "foodGroup": "Plants",
+      "states": [
+        "California",
+        "Illinois",
+        "Minnesota",
+        "North Carolina"
+      ],
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0228-2027",
+      "source": "openfda",
+      "firm": "Ana Salazar Modela Tu Cuerpo",
+      "product": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM tablet at night before bedtime with 8 oz. of water; never exceed the recommended dose.",
+      "reason": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product label.",
+      "classification": "Class I",
+      "foodRaw": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box. Label directions state: take 1 AM tablet in the morning with 8 oz. of water and 1 PM tablet at night before bedtime with 8 oz. of water; never exceed the recommended dose.",
+      "foodCategory": "Other",
+      "foodGroup": "Other",
+      "states": [],
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
     {
       "id": "openfda-H-0223-2027",
       "source": "openfda",
@@ -46,6 +79,25 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-0240-2027",
+      "source": "openfda",
+      "firm": "Shanghai Sanniu Food Co., Ltd",
+      "product": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
+      "reason": "Undeclared allergen ingredients (milk, shellfish)",
+      "classification": "Class I",
+      "foodRaw": "Sanniu Evergreen Biscuits; Net Wt. 400g/bag (20 bags/carton) UPC: 3010792044 (carton) UPC: N/A (5kg bulk container)",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "California",
+        "Illinois",
+        "Massachusetts",
+        "New York"
+      ],
+      "date": "2026-11-25",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-0224-2027",
       "source": "openfda",
       "firm": "Frutas y Hortalizas del Sur S.A.",
@@ -73,25 +125,6 @@
       "foodGroup": "Land Animals",
       "states": [
         "Oregon"
-      ],
-      "date": "2026-11-25",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-",
-      "source": "openfda",
-      "firm": "Shanghai Sanniu Food Co., Ltd",
-      "product": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
-      "reason": "Biscuit cracker contain undeclared allergen ingredients (milk and shellfish)",
-      "classification": "Not Yet Classified",
-      "foodRaw": "Sanniu Salt and Pepper Soda Biscuits; Net Wt. 120g per bag (3 bags per carton) UPC: 6-926664705713",
-      "foodCategory": "Seeded Vegetables",
-      "foodGroup": "Plants",
-      "states": [
-        "California",
-        "Illinois",
-        "Massachusetts",
-        "New York"
       ],
       "date": "2026-11-25",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -579,48 +612,6 @@
       "foodRaw": "Taco Dip. Ingredients: Refried Vegetarian Beans *** Guacamole (***Pico De Gallo [***Jalapeno Pepper]***), Pico De Gallo (***Jalapeno Pepper), Mild Cheddar Cheese *** Sour Cream *** Black Ripe Olives *** Green Onion, Taco Seasoning Mix *** Net Wt: 20 oz. Keep Refrigerated. Distributed by: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073581",
       "foodCategory": "Dairy",
       "foodGroup": "Land Animals",
-      "states": [
-        "Alabama",
-        "Arkansas",
-        "Florida",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Kansas",
-        "Kentucky",
-        "Louisiana",
-        "Maine",
-        "Massachusetts",
-        "Michigan",
-        "Minnesota",
-        "Mississippi",
-        "Missouri",
-        "Nebraska",
-        "New Hampshire",
-        "New York",
-        "North Carolina",
-        "Ohio",
-        "Oklahoma",
-        "South Carolina",
-        "Tennessee",
-        "Texas",
-        "Vermont",
-        "West Virginia",
-        "Wisconsin"
-      ],
-      "date": "2026-09-23",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1356-2026",
-      "source": "openfda",
-      "firm": "Taylor Fresh Foods Inc",
-      "product": "Pico De Gallo. Ingredients: Tomato, Onion, Jalapeno, Cilantro. Net Wt: 16 oz. Keep Refrigerated. Distributed By: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073536",
-      "reason": "Potential contamination with Salmonella.",
-      "classification": "Class I",
-      "foodRaw": "Pico De Gallo. Ingredients: Tomato, Onion, Jalapeno, Cilantro. Net Wt: 16 oz. Keep Refrigerated. Distributed By: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073536",
-      "foodCategory": "Herbs",
-      "foodGroup": "Plants",
       "states": [
         "Alabama",
         "Arkansas",
@@ -1229,6 +1220,22 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-0231-2027",
+      "source": "openfda",
+      "firm": "Salazar Tortilleria, LLC",
+      "product": "Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption. Refrigerated. Packaged in a Flexible plastic bag. 24oz (12 tortillas). UPC: 7 503007 867025",
+      "reason": "The ingredients statement declares flour but not wheat.",
+      "classification": "Class II",
+      "foodRaw": "Tortilleria Salazar Flour Tortillas. Ready-to-eat flour tortillas for human consumption. Refrigerated. Packaged in a Flexible plastic bag. 24oz (12 tortillas). UPC: 7 503007 867025",
+      "foodCategory": "Grains-beans",
+      "foodGroup": "Plants",
+      "states": [
+        "Colorado"
+      ],
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-0218-2027",
       "source": "openfda",
       "firm": "Smith Teamaker, LLC",
@@ -1347,59 +1354,6 @@
         "Rhode Island"
       ],
       "date": "2026-11-18",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0189-2027",
-      "source": "openfda",
-      "firm": "Crystal Temptations",
-      "product": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
-      "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
-      "classification": "Class II",
-      "foodRaw": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "Arizona",
-        "California",
-        "Connecticut",
-        "Georgia",
-        "Indiana",
-        "Massachusetts",
-        "Nevada",
-        "New Jersey",
-        "North Carolina",
-        "Ohio",
-        "Texas",
-        "Virginia",
-        "Wyoming"
-      ],
-      "date": "2026-11-11",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0178-2027",
-      "source": "openfda",
-      "firm": "Prosperity Organic Foods Inc",
-      "product": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
-      "reason": "Product recalled due to yeast, mold, and E. coli.",
-      "classification": "Class II",
-      "foodRaw": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Connecticut",
-        "Florida",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Iowa",
-        "Maryland",
-        "New Hampshire",
-        "New Jersey",
-        "Wisconsin"
-      ],
-      "date": "2026-11-04",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
