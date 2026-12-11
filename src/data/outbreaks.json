@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-11T00:44:57.505Z",
+  "generatedAt": "2026-12-11T06:35:41.018Z",
   "sources": {
     "cdc": {
       "ok": true,
-      "fetchedAt": "2026-12-11T00:44:57.510Z",
-      "lastSuccessAt": "2026-12-11T00:44:57.510Z",
+      "fetchedAt": "2026-12-11T06:35:41.021Z",
+      "lastSuccessAt": "2026-12-11T06:35:41.021Z",
       "error": null
     },
     "fda": {
-      "ok": true,
-      "fetchedAt": "2026-12-11T00:44:57.523Z",
+      "ok": false,
+      "fetchedAt": "2026-12-11T06:35:41.030Z",
       "lastSuccessAt": "2026-12-11T00:44:57.523Z",
-      "error": null
+      "error": "3 attempts failed for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks: HTTP 401 from https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks"
     }
   },
   "outbreaks": [
@@ -31,7 +31,7 @@
         "Virginia"
       ],
       "firstSeen": "2026-10-20T12:36:00Z",
-      "lastSeen": "2026-12-11T00:44:57.505Z",
+      "lastSeen": "2026-12-11T06:35:41.018Z",
       "closedAt": null,
       "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/index.html",
       "advice": "Recalled oysters are past their shelf life.",
@@ -10050,7 +10050,7 @@
       "stateCount": 16,
       "states": [],
       "firstSeen": "2026-08-21T15:35:00Z",
-      "lastSeen": "2026-12-11T00:44:57.505Z",
+      "lastSeen": "2026-12-11T06:35:41.018Z",
       "closedAt": "2026-11-13T00:39:57.536Z",
       "sourceUrl": "https://www.cdc.gov/ecoli/outbreaks/alfalfa-sprouts-08-26/index.html",
       "advice": "Always follow the four steps to food safety to prevent getting sick from E.",
