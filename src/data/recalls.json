@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T18:27:18.860Z",
+  "generatedAt": "2026-12-11T00:44:57.505Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-10T18:27:18.879Z",
-      "lastSuccessAt": "2026-12-10T18:27:18.879Z",
+      "fetchedAt": "2026-12-11T00:44:57.524Z",
+      "lastSuccessAt": "2026-12-11T00:44:57.524Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-10T18:27:18.880Z",
+      "fetchedAt": "2026-12-11T00:44:57.526Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
@@ -248,6 +248,40 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-0181-2027",
+      "source": "openfda",
+      "firm": "Oliva on Main",
+      "product": "Riad's Oliva to Go Hummus",
+      "reason": "contains undeclared sesame",
+      "classification": "Class I",
+      "foodRaw": "Riad's Oliva to Go Hummus",
+      "foodCategory": "Grains-beans",
+      "foodGroup": "Plants",
+      "states": [
+        "Connecticut",
+        "Massachusetts"
+      ],
+      "date": "2026-11-04",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0179-2027",
+      "source": "openfda",
+      "firm": "Oliva on Main",
+      "product": "Riad's Oliva to Go Baba Ghanouj",
+      "reason": "contains undeclared sesame",
+      "classification": "Class I",
+      "foodRaw": "Riad's Oliva to Go Baba Ghanouj",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "Connecticut",
+        "Massachusetts"
+      ],
+      "date": "2026-11-04",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-0141-2027",
       "source": "openfda",
       "firm": "El Ruisenor De Mexico, Inc.",
@@ -327,6 +361,22 @@
         "Nationwide"
       ],
       "date": "2026-10-28",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0016-2027",
+      "source": "openfda",
+      "firm": "A&P CREATIONS",
+      "product": "X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.",
+      "reason": "Product contains undeclared Sildenafil and Tadalafil.",
+      "classification": "Class I",
+      "foodRaw": "X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.",
+      "foodCategory": "Other",
+      "foodGroup": "Other",
+      "states": [
+        "Nationwide"
+      ],
+      "date": "2026-10-14",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -612,6 +662,48 @@
       "foodRaw": "Taco Dip. Ingredients: Refried Vegetarian Beans *** Guacamole (***Pico De Gallo [***Jalapeno Pepper]***), Pico De Gallo (***Jalapeno Pepper), Mild Cheddar Cheese *** Sour Cream *** Black Ripe Olives *** Green Onion, Taco Seasoning Mix *** Net Wt: 20 oz. Keep Refrigerated. Distributed by: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073581",
       "foodCategory": "Dairy",
       "foodGroup": "Land Animals",
+      "states": [
+        "Alabama",
+        "Arkansas",
+        "Florida",
+        "Georgia",
+        "Illinois",
+        "Indiana",
+        "Kansas",
+        "Kentucky",
+        "Louisiana",
+        "Maine",
+        "Massachusetts",
+        "Michigan",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Nebraska",
+        "New Hampshire",
+        "New York",
+        "North Carolina",
+        "Ohio",
+        "Oklahoma",
+        "South Carolina",
+        "Tennessee",
+        "Texas",
+        "Vermont",
+        "West Virginia",
+        "Wisconsin"
+      ],
+      "date": "2026-09-23",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-1356-2026",
+      "source": "openfda",
+      "firm": "Taylor Fresh Foods Inc",
+      "product": "Pico De Gallo. Ingredients: Tomato, Onion, Jalapeno, Cilantro. Net Wt: 16 oz. Keep Refrigerated. Distributed By: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073536",
+      "reason": "Potential contamination with Salmonella.",
+      "classification": "Class I",
+      "foodRaw": "Pico De Gallo. Ingredients: Tomato, Onion, Jalapeno, Cilantro. Net Wt: 16 oz. Keep Refrigerated. Distributed By: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073536",
+      "foodCategory": "Herbs",
+      "foodGroup": "Plants",
       "states": [
         "Alabama",
         "Arkansas",
@@ -1036,187 +1128,45 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-1219-2026",
+      "id": "openfda-H-1299-2026",
       "source": "openfda",
-      "firm": "La Colonia Foods Llc",
-      "product": "Selectos Latinos Requeson Mexicano Mexican Cottage Cheese, Net Weight 16 oz, packed into retail-sized clear plastic containers. Keep refrigerated.",
-      "reason": "Products may be contaminated with Listeria monocytogenes.",
+      "firm": "Taylor Farms de Mexico S. de R.L. de C.V.",
+      "product": "TAYLOR FARMS BLEND LETT/ROM BLEND WITH BAG 4/5# Iceberg, Romaine, Carrots, Red Cabbage products.",
+      "reason": "Potential Cyclospora contamination.",
       "classification": "Class I",
-      "foodRaw": "Selectos Latinos Requeson Mexicano Mexican Cottage Cheese, Net Weight 16 oz, packed into retail-sized clear plastic containers. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1206-2026",
-      "source": "openfda",
-      "firm": "Clover Hill Dairy, LLC",
-      "product": "Clover Hill Dairy LLP, mild cheese variety (Snack Pack Assorted Regular Mild Stix White Colby, Marble Jack, Yummy Cheddar). Sold in approximate 0.40-lb (6.4oz) units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "reason": "Product contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Clover Hill Dairy LLP, mild cheese variety (Snack Pack Assorted Regular Mild Stix White Colby, Marble Jack, Yummy Cheddar). Sold in approximate 0.40-lb (6.4oz) units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "New York",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1192-2026",
-      "source": "openfda",
-      "firm": "M.G. Foods, Inc.",
-      "product": "Spicy Breakfast Burrito sold under the following brand names: FRESH & READY FOODS Spicy Breakfast Burrito Net Wt. 8.2 oz (232g) UPC 1 00001 00029 7 and Sprig & Sprout Spicy Breakfast Burrito IN A SPICY TORTILLA NET WEIGHT 8.3oz (234g) Contains: Egg, Milk, Wheat. MG Foods Charlotte, NC 28272",
-      "reason": "Undeclared Soy. The firm received complaints of sausage in the burritos. Upon review the firm discovered the sausage contains soy which is not listed on the label.",
-      "classification": "Class I",
-      "foodRaw": "Spicy Breakfast Burrito sold under the following brand names: FRESH & READY FOODS Spicy Breakfast Burrito Net Wt. 8.2 oz (232g) UPC 1 00001 00029 7 and Sprig & Sprout Spicy Breakfast Burrito IN A SPICY TORTILLA NET WEIGHT 8.3oz (234g) Contains: Egg, Milk, Wheat. MG Foods Charlotte, NC 28272",
-      "foodCategory": "Sprouts",
+      "foodRaw": "TAYLOR FARMS BLEND LETT/ROM BLEND WITH BAG 4/5# Iceberg, Romaine, Carrots, Red Cabbage products.",
+      "foodCategory": "Vegetable Row Crops",
       "foodGroup": "Plants",
       "states": [
         "Alabama",
+        "Arkansas",
+        "Connecticut",
+        "Florida",
         "Georgia",
+        "Illinois",
+        "Indiana",
+        "Iowa",
+        "Kansas",
         "Kentucky",
+        "Louisiana",
+        "Maryland",
+        "Massachusetts",
+        "Michigan",
+        "Mississippi",
+        "Missouri",
+        "New Hampshire",
+        "New Jersey",
         "North Carolina",
+        "Ohio",
+        "Oklahoma",
+        "Pennsylvania",
         "South Carolina",
         "Tennessee",
+        "Texas",
         "Virginia",
-        "West Virginia"
+        "Wisconsin"
       ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1213-2026",
-      "source": "openfda",
-      "firm": "Clover Hill Dairy, LLC",
-      "product": "Clover Hill Dairy LLP, Pepper Jack Cheese Varieties (Jalapeno Cheddar, Pepper Jack, Sizzlin Colby with Habanero Peppers). Sold in approximate 1/2-lb, 1-lb, 2.5-lb, 5-lb, and 40-lb units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "reason": "Product contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Clover Hill Dairy LLP, Pepper Jack Cheese Varieties (Jalapeno Cheddar, Pepper Jack, Sizzlin Colby with Habanero Peppers). Sold in approximate 1/2-lb, 1-lb, 2.5-lb, 5-lb, and 40-lb units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "New York",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1222-2026",
-      "source": "openfda",
-      "firm": "FACTORY6, INC.",
-      "product": "Zen Principle Naturals Moringa Leaf Powder dietary supplement, 900mg capsules, 180 capsules per PET white bottle. Intended Use: take 2 capsules per day. Route of Administration: OraI. Manufactured for Zen Principle 774 Mays Blvd Incline Village, NV 89451. The product is offered as a 1-pack (180 capsules; Amazon code/FNSKU X000ZJJ4FT) and as a 2-pack (twin pack, 360 capsules; Amazon code/FNSKU X001",
-      "reason": "Possible Salmonella in Moringa Leaf Powder product.",
-      "classification": "Class I",
-      "foodRaw": "Zen Principle Naturals Moringa Leaf Powder dietary supplement, 900mg capsules, 180 capsules per PET white bottle. Intended Use: take 2 capsules per day. Route of Administration: OraI. Manufactured for Zen Principle 774 Mays Blvd Incline Village, NV 89451. The product is offered as a 1-pack (180 capsules; Amazon code/FNSKU X000ZJJ4FT) and as a 2-pack (twin pack, 360 capsules; Amazon code/FNSKU X001",
-      "foodCategory": "Other",
-      "foodGroup": "Other",
-      "states": [
-        "Nevada"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1205-2026",
-      "source": "openfda",
-      "firm": "Clover Hill Dairy, LLC",
-      "product": "Clover Hill Dairy LLP, Mild Cheese Variety (Yummy Cheddar, White Cheddar, White Colby, Monterey Jack, Marble Jack). Sold in 1/2-lb, 1-lb, 2.5-lb, 5-lb, and 40-lb units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "reason": "Product contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Clover Hill Dairy LLP, Mild Cheese Variety (Yummy Cheddar, White Cheddar, White Colby, Monterey Jack, Marble Jack). Sold in 1/2-lb, 1-lb, 2.5-lb, 5-lb, and 40-lb units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "New York",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1214-2026",
-      "source": "openfda",
-      "firm": "Clover Hill Dairy, LLC",
-      "product": "Clover Hill Dairy LLP, Pepper Jack Cheese Varieties (Snack Pack Assorted Pepperjack Stix (Jalapeno Cheddar, Pepper Jack)). Sold in approximate 0.40-lb (6.4oz) units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "reason": "Product contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Clover Hill Dairy LLP, Pepper Jack Cheese Varieties (Snack Pack Assorted Pepperjack Stix (Jalapeno Cheddar, Pepper Jack)). Sold in approximate 0.40-lb (6.4oz) units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "New York",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1201-2026",
-      "source": "openfda",
-      "firm": "Clover Hill Dairy, LLC",
-      "product": "Clover Hill Dairy LLP, Soft Cuajada in Brine, sold in five (5) gallon and two (2) gallon buckets. Unknown information: labeling. Keep refrigerated.",
-      "reason": "Product contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Clover Hill Dairy LLP, Soft Cuajada in Brine, sold in five (5) gallon and two (2) gallon buckets. Unknown information: labeling. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "New York",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1210-2026",
-      "source": "openfda",
-      "firm": "Clover Hill Dairy, LLC",
-      "product": "Clover Hill Dairy LLP, Sharp Cheese Snack Pack Sharp Stix White or Yellow. Sold in approximate 0.40-lb (6.4oz) units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "reason": "Product contaminated with Listeria monocytogenes.",
-      "classification": "Class I",
-      "foodRaw": "Clover Hill Dairy LLP, Sharp Cheese Snack Pack Sharp Stix White or Yellow. Sold in approximate 0.40-lb (6.4oz) units. Unknown information: packaging, labeling, or total quantity of product distributed. Keep refrigerated.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Maryland",
-        "New York",
-        "Virginia"
-      ],
-      "date": "2026-08-12",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1237-2026",
-      "source": "openfda",
-      "firm": "Kerry, Inc",
-      "product": "KC Everyday Mac & Cheese, 3lb x 6. Item # 20609055. 6 - 3 lb pouches, Net Wt: 18 lb. (8.16Kg). Fully Cooked. Keep Frozen. Distributed By: Kerry Inc, Beloit, WI 53511.",
-      "reason": "Undeclared allergen (egg)",
-      "classification": "Class I",
-      "foodRaw": "KC Everyday Mac & Cheese, 3lb x 6. Item # 20609055. 6 - 3 lb pouches, Net Wt: 18 lb. (8.16Kg). Fully Cooked. Keep Frozen. Distributed By: Kerry Inc, Beloit, WI 53511.",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Illinois",
-        "Iowa",
-        "Oklahoma",
-        "South Dakota",
-        "Texas"
-      ],
-      "date": "2026-08-12",
+      "date": "2026-08-19",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1231,6 +1181,22 @@
       "foodGroup": "Plants",
       "states": [
         "Colorado"
+      ],
+      "date": "2026-12-02",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-",
+      "source": "openfda",
+      "firm": "REPUBLIC OF TEA",
+      "product": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
+      "reason": "May contain Cranberry Spice Hibiscus herbal tea instead of the tea blend labeled on the tin. This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside. The herbal tea that could be in the tin contains hibiscus, cinnamon, ginger, carob bits, apple bits, sweet blackberry leaves, cardamom seeds, natural flavors, chicory root, peppe",
+      "classification": "Class II",
+      "foodRaw": "The Republic of Tea Decaf Comfort and Joy Holiday Spice Blend Net Weight 2.8oz, 50 teabag tin. UPC 742676401100",
+      "foodCategory": "Other",
+      "foodGroup": "Other",
+      "states": [
+        "Nationwide"
       ],
       "date": "2026-12-02",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -1354,6 +1320,59 @@
         "Rhode Island"
       ],
       "date": "2026-11-18",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0189-2027",
+      "source": "openfda",
+      "firm": "Crystal Temptations",
+      "product": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
+      "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
+      "classification": "Class II",
+      "foodRaw": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "Arizona",
+        "California",
+        "Connecticut",
+        "Georgia",
+        "Indiana",
+        "Massachusetts",
+        "Nevada",
+        "New Jersey",
+        "North Carolina",
+        "Ohio",
+        "Texas",
+        "Virginia",
+        "Wyoming"
+      ],
+      "date": "2026-11-11",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0178-2027",
+      "source": "openfda",
+      "firm": "Prosperity Organic Foods Inc",
+      "product": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
+      "reason": "Product recalled due to yeast, mold, and E. coli.",
+      "classification": "Class II",
+      "foodRaw": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Connecticut",
+        "Florida",
+        "Georgia",
+        "Illinois",
+        "Indiana",
+        "Iowa",
+        "Maryland",
+        "New Hampshire",
+        "New Jersey",
+        "Wisconsin"
+      ],
+      "date": "2026-11-04",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1549,6 +1568,50 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-0150-2027",
+      "source": "openfda",
+      "firm": "El Ruisenor De Mexico, Inc.",
+      "product": "Dried Diced Pineapple; packaged in 1lb, 5lb, 44lb clear plastic units. No UPC",
+      "reason": "undeclared allergen ingredient (Sulfites)",
+      "classification": "Class II",
+      "foodRaw": "Dried Diced Pineapple; packaged in 1lb, 5lb, 44lb clear plastic units. No UPC",
+      "foodCategory": "Fruits",
+      "foodGroup": "Plants",
+      "states": [
+        "California",
+        "Hawaii",
+        "Illinois",
+        "Kansas",
+        "Nevada",
+        "Oregon",
+        "Washington"
+      ],
+      "date": "2026-10-28",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0121-2027",
+      "source": "openfda",
+      "firm": "El Ruisenor De Mexico, Inc.",
+      "product": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
+      "reason": "undeclared allergen ingredient (Wheat, Yellow #6, Soy)",
+      "classification": "Class II",
+      "foodRaw": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "California",
+        "Hawaii",
+        "Illinois",
+        "Kansas",
+        "Nevada",
+        "Oregon",
+        "Washington"
+      ],
+      "date": "2026-10-28",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-0094-2027",
       "source": "openfda",
       "firm": "Stewart's Shops Corp.",
@@ -1583,6 +1646,23 @@
         "Maryland",
         "Ohio",
         "Tennessee"
+      ],
+      "date": "2026-10-21",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0091-2027",
+      "source": "openfda",
+      "firm": "DARING FOODS INC",
+      "product": "Made From Plants; Daring; Plant Steak Bites; Ready in 4 Mins Microwaveable Pouch; UPC: 86001124319",
+      "reason": "defective packaging; packaging can rupture/explode during cooking.",
+      "classification": "Class II",
+      "foodRaw": "Made From Plants; Daring; Plant Steak Bites; Ready in 4 Mins Microwaveable Pouch; UPC: 86001124319",
+      "foodCategory": "Beef",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Florida",
+        "North Carolina"
       ],
       "date": "2026-10-21",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -1819,44 +1899,6 @@
         "Vermont"
       ],
       "date": "2026-08-26",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1223-2026",
-      "source": "openfda",
-      "firm": "PT Organics Limited",
-      "product": "Pumpkin Tree Peter Rabbit Organics Banana & Strawberry fruit puree, 4oz/113g pouch, UPC 815367010780, PTO Item 10720. Distributed by: PT Organics Ltd, 333 South State St, Suite V-142, Lake Oswego, OR 97034. Product is pasteurized blend of banana and strawberry purees sold in single serve spouted flexible film pouch (4oz/113g) with red cap. It is intended for consumption by children aged +6 months.",
-      "reason": "Possible foreign object (thin, soft plastic strands).",
-      "classification": "Class II",
-      "foodRaw": "Pumpkin Tree Peter Rabbit Organics Banana & Strawberry fruit puree, 4oz/113g pouch, UPC 815367010780, PTO Item 10720. Distributed by: PT Organics Ltd, 333 South State St, Suite V-142, Lake Oswego, OR 97034. Product is pasteurized blend of banana and strawberry purees sold in single serve spouted flexible film pouch (4oz/113g) with red cap. It is intended for consumption by children aged +6 months.",
-      "foodCategory": "Fruits",
-      "foodGroup": "Plants",
-      "states": [
-        "Alabama",
-        "Arizona",
-        "California",
-        "Colorado",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Iowa",
-        "Kansas",
-        "Michigan",
-        "Minnesota",
-        "New Jersey",
-        "New York",
-        "North Carolina",
-        "Ohio",
-        "Oregon",
-        "Pennsylvania",
-        "South Carolina",
-        "Tennessee",
-        "Texas",
-        "Virginia",
-        "Washington",
-        "Wisconsin"
-      ],
-      "date": "2026-08-12",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
