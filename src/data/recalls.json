@@ -1,20 +1,36 @@
 {
-  "generatedAt": "2026-12-14T18:25:57.682Z",
+  "generatedAt": "2026-12-15T00:46:14.273Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-14T18:25:57.697Z",
-      "lastSuccessAt": "2026-12-14T18:25:57.697Z",
+      "fetchedAt": "2026-12-15T00:46:14.286Z",
+      "lastSuccessAt": "2026-12-15T00:46:14.286Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-14T18:25:57.698Z",
+      "fetchedAt": "2026-12-15T00:46:14.287Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
   },
   "recalls": [
+    {
+      "id": "openfda-H-0247-2027",
+      "source": "openfda",
+      "firm": "SK Food Group",
+      "product": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only",
+      "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+      "classification": "Class I",
+      "foodRaw": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz. individually wrapped sandwiches, Net Wt. 9.38 LB, Item #: 7093747, UPC: 1024683900379, Keep Frozen / Perishable, MFG By: SK Food Group Groveport, OH 43125, distributed for institutional/foodservice use only",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Virginia"
+      ],
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
     {
       "id": "openfda-H-0232-2027",
       "source": "openfda",
@@ -243,40 +259,6 @@
       "foodGroup": "Plants",
       "states": [
         "North Carolina"
-      ],
-      "date": "2026-11-04",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0181-2027",
-      "source": "openfda",
-      "firm": "Oliva on Main",
-      "product": "Riad's Oliva to Go Hummus",
-      "reason": "contains undeclared sesame",
-      "classification": "Class I",
-      "foodRaw": "Riad's Oliva to Go Hummus",
-      "foodCategory": "Grains-beans",
-      "foodGroup": "Plants",
-      "states": [
-        "Connecticut",
-        "Massachusetts"
-      ],
-      "date": "2026-11-04",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0179-2027",
-      "source": "openfda",
-      "firm": "Oliva on Main",
-      "product": "Riad's Oliva to Go Baba Ghanouj",
-      "reason": "contains undeclared sesame",
-      "classification": "Class I",
-      "foodRaw": "Riad's Oliva to Go Baba Ghanouj",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "Connecticut",
-        "Massachusetts"
       ],
       "date": "2026-11-04",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -1128,45 +1110,38 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-1299-2026",
+      "id": "openfda-H-0239-2027",
       "source": "openfda",
-      "firm": "Taylor Farms de Mexico S. de R.L. de C.V.",
-      "product": "TAYLOR FARMS BLEND LETT/ROM BLEND WITH BAG 4/5# Iceberg, Romaine, Carrots, Red Cabbage products.",
-      "reason": "Potential Cyclospora contamination.",
-      "classification": "Class I",
-      "foodRaw": "TAYLOR FARMS BLEND LETT/ROM BLEND WITH BAG 4/5# Iceberg, Romaine, Carrots, Red Cabbage products.",
-      "foodCategory": "Vegetable Row Crops",
+      "firm": "The H.T. Hackney Company",
+      "product": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "reason": "Foreign object: potential metal shavings",
+      "classification": "Class II",
+      "foodRaw": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup UPC 850036694694",
+      "foodCategory": "Nuts-seeds",
       "foodGroup": "Plants",
       "states": [
-        "Alabama",
-        "Arkansas",
-        "Connecticut",
-        "Florida",
-        "Georgia",
         "Illinois",
-        "Indiana",
-        "Iowa",
-        "Kansas",
         "Kentucky",
-        "Louisiana",
-        "Maryland",
-        "Massachusetts",
         "Michigan",
-        "Mississippi",
-        "Missouri",
-        "New Hampshire",
-        "New Jersey",
-        "North Carolina",
-        "Ohio",
-        "Oklahoma",
-        "Pennsylvania",
-        "South Carolina",
-        "Tennessee",
-        "Texas",
-        "Virginia",
-        "Wisconsin"
+        "Missouri"
       ],
-      "date": "2026-08-19",
+      "date": "2026-12-09",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0249-2027",
+      "source": "openfda",
+      "firm": "Van-Lang Enterprises, Inc.",
+      "product": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwiches total per case.",
+      "reason": "Potential listeria monocytogenes contamination",
+      "classification": "Class II",
+      "foodRaw": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945. Packaged in trays with clear plastic bags; five trays per case, ten sandwiches per tray, 50 sandwiches total per case.",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Illinois"
+      ],
+      "date": "2026-12-09",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1590,28 +1565,6 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-0121-2027",
-      "source": "openfda",
-      "firm": "El Ruisenor De Mexico, Inc.",
-      "product": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
-      "reason": "undeclared allergen ingredient (Wheat, Yellow #6, Soy)",
-      "classification": "Class II",
-      "foodRaw": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "California",
-        "Hawaii",
-        "Illinois",
-        "Kansas",
-        "Nevada",
-        "Oregon",
-        "Washington"
-      ],
-      "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
       "id": "openfda-H-0094-2027",
       "source": "openfda",
       "firm": "Stewart's Shops Corp.",
@@ -1899,6 +1852,29 @@
         "Vermont"
       ],
       "date": "2026-08-26",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0242-2027",
+      "source": "openfda",
+      "firm": "SIMPLOT GLOBAL FOOD LLC",
+      "product": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5 lb bags per 15 lb case with SKU: 10071179003236 for institutional/food service distribution only (not for retail sale)",
+      "reason": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+      "classification": "Class III",
+      "foodRaw": "Simplot Simple Goodness Whole Edamame, frozen, Net Wt. 40 oz (2.5 lb) 1.13kg, in a poly bag with UPC: 071179003239, Distributed by J.R. Simplot Company Boise, ID 83707, Product of China; packed 6/2.5 lb bags per 15 lb case with SKU: 10071179003236 for institutional/food service distribution only (not for retail sale)",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "Alabama",
+        "Florida",
+        "Georgia",
+        "North Carolina",
+        "Oklahoma",
+        "South Carolina",
+        "Tennessee",
+        "Texas"
+      ],
+      "date": "2026-12-09",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
