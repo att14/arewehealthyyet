@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T06:27:03.902Z",
+  "generatedAt": "2026-12-18T12:24:08.198Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-18T06:27:03.923Z",
-      "lastSuccessAt": "2026-12-18T06:27:03.923Z",
+      "fetchedAt": "2026-12-18T12:24:08.217Z",
+      "lastSuccessAt": "2026-12-18T12:24:08.217Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-18T06:27:03.925Z",
+      "fetchedAt": "2026-12-18T12:24:08.219Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
