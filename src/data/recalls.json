@@ -1,20 +1,88 @@
 {
-  "generatedAt": "2026-12-21T18:21:29.713Z",
+  "generatedAt": "2026-12-22T00:35:55.842Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-21T18:21:29.728Z",
-      "lastSuccessAt": "2026-12-21T18:21:29.728Z",
+      "fetchedAt": "2026-12-22T00:35:55.860Z",
+      "lastSuccessAt": "2026-12-22T00:35:55.860Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-21T18:21:29.729Z",
+      "fetchedAt": "2026-12-22T00:35:55.861Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
   },
   "recalls": [
+    {
+      "id": "openfda-H-0273-2027",
+      "source": "openfda",
+      "firm": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "product": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by Date 03/25",
+      "reason": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "classification": "Class I",
+      "foodRaw": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by Date 03/25",
+      "foodCategory": "Eggs",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Florida",
+        "Georgia",
+        "Tennessee"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0272-2027",
+      "source": "openfda",
+      "firm": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "product": "Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Bacon Egg, Best by Date 3/25",
+      "reason": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "classification": "Class I",
+      "foodRaw": "Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Bacon Egg, Best by Date 3/25",
+      "foodCategory": "Eggs",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Florida",
+        "Georgia",
+        "Tennessee"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0274-2027",
+      "source": "openfda",
+      "firm": "FRESHPOINT CENTRAL FLORIDA, INC.",
+      "product": "Item #010854, 1/40 CT, Created Fresh, Bulk 40 CT Breakfast Sandwich Ham Egg, Best by Date 3/25",
+      "reason": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+      "classification": "Class I",
+      "foodRaw": "Item #010854, 1/40 CT, Created Fresh, Bulk 40 CT Breakfast Sandwich Ham Egg, Best by Date 3/25",
+      "foodCategory": "Eggs",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Florida",
+        "Georgia",
+        "Tennessee"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0276-2027",
+      "source": "openfda",
+      "firm": "USA LESS Inc.",
+      "product": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard box, UPC 724087947668.",
+      "reason": "Presence of undeclared drug ingredient Tadalafil.",
+      "classification": "Class I",
+      "foodRaw": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages. Product is packed into black cardboard box, UPC 724087947668.",
+      "foodCategory": "Oils-sugars",
+      "foodGroup": "Plants",
+      "states": [],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
     {
       "id": "openfda-H-0247-2027",
       "source": "openfda",
@@ -264,40 +332,6 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-0181-2027",
-      "source": "openfda",
-      "firm": "Oliva on Main",
-      "product": "Riad's Oliva to Go Hummus",
-      "reason": "contains undeclared sesame",
-      "classification": "Class I",
-      "foodRaw": "Riad's Oliva to Go Hummus",
-      "foodCategory": "Grains-beans",
-      "foodGroup": "Plants",
-      "states": [
-        "Connecticut",
-        "Massachusetts"
-      ],
-      "date": "2026-11-04",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0179-2027",
-      "source": "openfda",
-      "firm": "Oliva on Main",
-      "product": "Riad's Oliva to Go Baba Ghanouj",
-      "reason": "contains undeclared sesame",
-      "classification": "Class I",
-      "foodRaw": "Riad's Oliva to Go Baba Ghanouj",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "Connecticut",
-        "Massachusetts"
-      ],
-      "date": "2026-11-04",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
       "id": "openfda-H-0141-2027",
       "source": "openfda",
       "firm": "El Ruisenor De Mexico, Inc.",
@@ -377,22 +411,6 @@
         "Nationwide"
       ],
       "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0016-2027",
-      "source": "openfda",
-      "firm": "A&P CREATIONS",
-      "product": "X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.",
-      "reason": "Product contains undeclared Sildenafil and Tadalafil.",
-      "classification": "Class I",
-      "foodRaw": "X10 Natural Enhancement Supplement, 0.5 fl oz/sachet (15 mL), 7 sachets/box, UPC: 7708075247094, Manufactured by FutuPro S.A.S., Colombian Industry; Distributed by Natur Fuel, 2725 Armstrong Avenue, Clermont, FL 34714.",
-      "foodCategory": "Other",
-      "foodGroup": "Other",
-      "states": [
-        "Nationwide"
-      ],
-      "date": "2026-10-14",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -711,90 +729,6 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-1356-2026",
-      "source": "openfda",
-      "firm": "Taylor Fresh Foods Inc",
-      "product": "Pico De Gallo. Ingredients: Tomato, Onion, Jalapeno, Cilantro. Net Wt: 16 oz. Keep Refrigerated. Distributed By: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073536",
-      "reason": "Potential contamination with Salmonella.",
-      "classification": "Class I",
-      "foodRaw": "Pico De Gallo. Ingredients: Tomato, Onion, Jalapeno, Cilantro. Net Wt: 16 oz. Keep Refrigerated. Distributed By: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223073536",
-      "foodCategory": "Herbs",
-      "foodGroup": "Plants",
-      "states": [
-        "Alabama",
-        "Arkansas",
-        "Florida",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Kansas",
-        "Kentucky",
-        "Louisiana",
-        "Maine",
-        "Massachusetts",
-        "Michigan",
-        "Minnesota",
-        "Mississippi",
-        "Missouri",
-        "Nebraska",
-        "New Hampshire",
-        "New York",
-        "North Carolina",
-        "Ohio",
-        "Oklahoma",
-        "South Carolina",
-        "Tennessee",
-        "Texas",
-        "Vermont",
-        "West Virginia",
-        "Wisconsin"
-      ],
-      "date": "2026-09-23",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1348-2026",
-      "source": "openfda",
-      "firm": "Taylor Fresh Foods Inc",
-      "product": "Spicy Pimento Cheese Dip. Ingredients: Sharp Cheddar Cheese *** Cream Cheese *** Piquillo Peppers *** Jalapeno Pepper, Mayonnaise *** Cayenne Pepper Sauce *** Dijon Mustard *** Granulated Garlic, Cayenne Pepper, Pimiento Peppers *** Net Wt: 10 oz. Keep Refrigerated. Distributed by: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223116448",
-      "reason": "Potential contamination with Salmonella.",
-      "classification": "Class I",
-      "foodRaw": "Spicy Pimento Cheese Dip. Ingredients: Sharp Cheddar Cheese *** Cream Cheese *** Piquillo Peppers *** Jalapeno Pepper, Mayonnaise *** Cayenne Pepper Sauce *** Dijon Mustard *** Granulated Garlic, Cayenne Pepper, Pimiento Peppers *** Net Wt: 10 oz. Keep Refrigerated. Distributed by: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223116448",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Alabama",
-        "Arkansas",
-        "Florida",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Kansas",
-        "Kentucky",
-        "Louisiana",
-        "Maine",
-        "Massachusetts",
-        "Michigan",
-        "Minnesota",
-        "Mississippi",
-        "Missouri",
-        "Nebraska",
-        "New Hampshire",
-        "New York",
-        "North Carolina",
-        "Ohio",
-        "Oklahoma",
-        "South Carolina",
-        "Tennessee",
-        "Texas",
-        "Vermont",
-        "West Virginia",
-        "Wisconsin"
-      ],
-      "date": "2026-09-23",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
       "id": "openfda-H-1331-2026",
       "source": "openfda",
       "firm": "EURO FOODS GROUP USA NJ INC",
@@ -978,6 +912,100 @@
         "Wisconsin"
       ],
       "date": "2026-08-26",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0264-2027",
+      "source": "openfda",
+      "firm": "Joonsung Trading, Inc.",
+      "product": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, Soy Sauce, Hondash. Contains Milk and Tuna.",
+      "reason": "Undeclared Wheat. Contains statement does not declare soy.",
+      "classification": "Class II",
+      "foodRaw": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated. Affected label declares Ingredient: Sugar, Black Pepper, Garlic Powder, Soy Sauce, Hondash. Contains Milk and Tuna.",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Oregon",
+        "Washington"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0293-2027",
+      "source": "openfda",
+      "firm": "Craft Kitchen, LLC",
+      "product": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerated CRAFT KITCHENS MARYLAND HEIGHTS, MO 63043\" UPC 797734418170.",
+      "reason": "Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken.",
+      "classification": "Class II",
+      "foodRaw": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerated CRAFT KITCHENS MARYLAND HEIGHTS, MO 63043\" UPC 797734418170.",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Illinois",
+        "Missouri",
+        "Nationwide"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0285-2027",
+      "source": "openfda",
+      "firm": "HUEL INC",
+      "product": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298123",
+      "reason": "wheat cross-contact contamination",
+      "classification": "Class II",
+      "foodRaw": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298123",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0266-2027",
+      "source": "openfda",
+      "firm": "Joonsung Trading, Inc.",
+      "product": "Yakisoba Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Soy Sauce, Tomato Puree & Ketchup, Oyster Sauce, Worcestershire Sauce, Sugar, Onion & Garlic Powder. Hondashi, Black Pepper, Corn Starch. Contains Milk and Tuna, Anchovy.",
+      "reason": "Undeclared Wheat and the Contains statement does not declare Soy.",
+      "classification": "Class II",
+      "foodRaw": "Yakisoba Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Soy Sauce, Tomato Puree & Ketchup, Oyster Sauce, Worcestershire Sauce, Sugar, Onion & Garlic Powder. Hondashi, Black Pepper, Corn Starch. Contains Milk and Tuna, Anchovy.",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Oregon",
+        "Washington"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0284-2027",
+      "source": "openfda",
+      "firm": "HUEL INC",
+      "product": "Huel Salted Caramel Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298130",
+      "reason": "wheat cross-contact contamination",
+      "classification": "Class II",
+      "foodRaw": "Huel Salted Caramel Flavor nutritionally complete powdered food, 60oz bag containing 17 servings, UPC 5060925298130",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0288-2027",
+      "source": "openfda",
+      "firm": "HUEL INC",
+      "product": "Huel Essential Vanilla Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290455",
+      "reason": "wheat cross-contact contamination",
+      "classification": "Class II",
+      "foodRaw": "Huel Essential Vanilla Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290455",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [],
+      "date": "2026-12-16",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1166,59 +1194,6 @@
         "Rhode Island"
       ],
       "date": "2026-11-18",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0189-2027",
-      "source": "openfda",
-      "firm": "Crystal Temptations",
-      "product": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
-      "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
-      "classification": "Class II",
-      "foodRaw": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag - 10 oz. Acrylic Box - 7 oz. Eyeball Jar - 10.5 oz. Pouch Bag 16 oz. Tag & Bell Bag 11 oz.. Packaged in the following container types: Bag, Box, Plastic Jar. 12 packages per case.",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "Arizona",
-        "California",
-        "Connecticut",
-        "Georgia",
-        "Indiana",
-        "Massachusetts",
-        "Nevada",
-        "New Jersey",
-        "North Carolina",
-        "Ohio",
-        "Texas",
-        "Virginia",
-        "Wyoming"
-      ],
-      "date": "2026-11-11",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0178-2027",
-      "source": "openfda",
-      "firm": "Prosperity Organic Foods Inc",
-      "product": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
-      "reason": "Product recalled due to yeast, mold, and E. coli.",
-      "classification": "Class II",
-      "foodRaw": "Miyoko's Creamery European Style Salted Plant Milk Butter, Net Wt. 8 OZ (227G). UPC 857554005773. Distributed By: Prosperity Organic Foods, Inc. Boise, Idaho 83702. Product is perishable and stored refrigerated/frozen. Product is initially packaged in wax paper wrapping and into an SBS carton. Secondary packaging is the corrugated case for shipment, labeled as Miyoko's Creamery Organic European St",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Connecticut",
-        "Florida",
-        "Georgia",
-        "Illinois",
-        "Indiana",
-        "Iowa",
-        "Maryland",
-        "New Hampshire",
-        "New Jersey",
-        "Wisconsin"
-      ],
-      "date": "2026-11-04",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -1414,66 +1389,6 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
-      "id": "openfda-H-0150-2027",
-      "source": "openfda",
-      "firm": "El Ruisenor De Mexico, Inc.",
-      "product": "Dried Diced Pineapple; packaged in 1lb, 5lb, 44lb clear plastic units. No UPC",
-      "reason": "undeclared allergen ingredient (Sulfites)",
-      "classification": "Class II",
-      "foodRaw": "Dried Diced Pineapple; packaged in 1lb, 5lb, 44lb clear plastic units. No UPC",
-      "foodCategory": "Fruits",
-      "foodGroup": "Plants",
-      "states": [
-        "California",
-        "Hawaii",
-        "Illinois",
-        "Kansas",
-        "Nevada",
-        "Oregon",
-        "Washington"
-      ],
-      "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0121-2027",
-      "source": "openfda",
-      "firm": "El Ruisenor De Mexico, Inc.",
-      "product": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
-      "reason": "undeclared allergen ingredient (Wheat, Yellow #6, Soy)",
-      "classification": "Class II",
-      "foodRaw": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
-      "foodCategory": null,
-      "foodGroup": null,
-      "states": [
-        "California",
-        "Hawaii",
-        "Illinois",
-        "Kansas",
-        "Nevada",
-        "Oregon",
-        "Washington"
-      ],
-      "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0164-2027",
-      "source": "openfda",
-      "firm": "Trader Joe's Company",
-      "product": "Trader Joe's Crispy Rice Milk Chocolate Bar; Imported from Belgium, 3- 1.75 oz bars. Package contains 3 individually wrapped bars packaged together within one outer label. UPC: 00515092",
-      "reason": "Undeclared wheat. Product outer label incorrect; contains wrong allergen ingredients.",
-      "classification": "Class II",
-      "foodRaw": "Trader Joe's Crispy Rice Milk Chocolate Bar; Imported from Belgium, 3- 1.75 oz bars. Package contains 3 individually wrapped bars packaged together within one outer label. UPC: 00515092",
-      "foodCategory": "Dairy",
-      "foodGroup": "Land Animals",
-      "states": [
-        "California"
-      ],
-      "date": "2026-10-28",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
       "id": "openfda-H-0094-2027",
       "source": "openfda",
       "firm": "Stewart's Shops Corp.",
@@ -1508,23 +1423,6 @@
         "Maryland",
         "Ohio",
         "Tennessee"
-      ],
-      "date": "2026-10-21",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-0091-2027",
-      "source": "openfda",
-      "firm": "DARING FOODS INC",
-      "product": "Made From Plants; Daring; Plant Steak Bites; Ready in 4 Mins Microwaveable Pouch; UPC: 86001124319",
-      "reason": "defective packaging; packaging can rupture/explode during cooking.",
-      "classification": "Class II",
-      "foodRaw": "Made From Plants; Daring; Plant Steak Bites; Ready in 4 Mins Microwaveable Pouch; UPC: 86001124319",
-      "foodCategory": "Beef",
-      "foodGroup": "Land Animals",
-      "states": [
-        "Florida",
-        "North Carolina"
       ],
       "date": "2026-10-21",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -1614,26 +1512,6 @@
       "foodGroup": "Plants",
       "states": [
         "Connecticut",
-        "New Jersey",
-        "New York",
-        "Pennsylvania"
-      ],
-      "date": "2026-09-23",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1382-2026",
-      "source": "openfda",
-      "firm": "Buckhead Meat Company D.B.A. Trinity Seafood",
-      "product": "Buckhead, Tuna, 10lb cs, 12lb cs, 15lb cs, 3-5lb cs, Styrofoam container, Keep Refrigerated",
-      "reason": "The Firm was notified by NJ Department of Health of two samples collected from tuna with reported high levels of scombrotoxin.",
-      "classification": "Class II",
-      "foodRaw": "Buckhead, Tuna, 10lb cs, 12lb cs, 15lb cs, 3-5lb cs, Styrofoam container, Keep Refrigerated",
-      "foodCategory": "Fish",
-      "foodGroup": "Aquatic Animals",
-      "states": [
-        "Connecticut",
-        "Maryland",
         "New Jersey",
         "New York",
         "Pennsylvania"
@@ -1781,6 +1659,39 @@
         "Vermont"
       ],
       "date": "2026-08-26",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0289-2027",
+      "source": "openfda",
+      "firm": "Neurogum, Inc.",
+      "product": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90). Caffeinated peppermint mint labeled as a dietary supplement, containing natural caffeine (green coffee bean extract), L-theanine, vitamin B6 and vitamin B12. Shelf stable. OTHER INGREDIENTS: Sorbitol, Natural Flavors, Magnesium Stearate, Spirulina Extract for Blue Color Flakes, Monk Fruit, Steviol Glycosides, Gum Arabic. Flex",
+      "reason": "Calcium stearate and sucralose are not listed in the ingredients statement.",
+      "classification": "Class III",
+      "foodRaw": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90). Caffeinated peppermint mint labeled as a dietary supplement, containing natural caffeine (green coffee bean extract), L-theanine, vitamin B6 and vitamin B12. Shelf stable. OTHER INGREDIENTS: Sorbitol, Natural Flavors, Magnesium Stearate, Spirulina Extract for Blue Color Flakes, Monk Fruit, Steviol Glycosides, Gum Arabic. Flex",
+      "foodCategory": "Herbs",
+      "foodGroup": "Plants",
+      "states": [
+        "Nationwide"
+      ],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0268-2027",
+      "source": "openfda",
+      "firm": "Joonsung Trading, Inc.",
+      "product": "Albacore Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Reg. Vinegar, Sushi Vinegar, Garlic Powder, Soy Sauce. Contains Soy.",
+      "reason": "Undeclared Wheat.",
+      "classification": "Class III",
+      "foodRaw": "Albacore Sauce packaged in 0.5 gallon jugs, keep refrigerated. Affected label declares Ingredient: Reg. Vinegar, Sushi Vinegar, Garlic Powder, Soy Sauce. Contains Soy.",
+      "foodCategory": "Root/Underground",
+      "foodGroup": "Plants",
+      "states": [
+        "Oregon",
+        "Washington"
+      ],
+      "date": "2026-12-16",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
