@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-23T18:22:37.869Z",
+  "generatedAt": "2026-12-24T00:36:28.632Z",
   "sources": {
     "nndss": {
       "ok": true,
-      "fetchedAt": "2026-12-23T18:22:37.888Z",
-      "lastSuccessAt": "2026-12-23T18:22:37.888Z",
+      "fetchedAt": "2026-12-24T00:36:28.654Z",
+      "lastSuccessAt": "2026-12-24T00:36:28.654Z",
       "error": null
     }
   },
@@ -257,6 +257,11 @@
           "year": 2026,
           "week": 49,
           "cases": 450
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "cases": 522
         }
       ],
       "previousYear": [
@@ -504,10 +509,15 @@
           "year": 2025,
           "week": 49,
           "cases": 554
+        },
+        {
+          "year": 2025,
+          "week": 50,
+          "cases": 363
         }
       ],
-      "currentYearTotal": 29975,
-      "previousYearTotalToDate": 24993
+      "currentYearTotal": 30497,
+      "previousYearTotalToDate": 25356
     },
     {
       "label": "Shiga toxin-producing Escherichia coli (STEC)",
@@ -757,6 +767,11 @@
           "year": 2026,
           "week": 49,
           "cases": 132
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "cases": 114
         }
       ],
       "previousYear": [
@@ -1004,10 +1019,15 @@
           "year": 2025,
           "week": 49,
           "cases": 141
+        },
+        {
+          "year": 2025,
+          "week": 50,
+          "cases": 118
         }
       ],
-      "currentYearTotal": 8265,
-      "previousYearTotalToDate": 7187
+      "currentYearTotal": 8379,
+      "previousYearTotalToDate": 7305
     },
     {
       "label": "Listeriosis, Confirmed",
@@ -1257,6 +1277,11 @@
           "year": 2026,
           "week": 49,
           "cases": 9
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "cases": 3
         }
       ],
       "previousYear": [
@@ -1499,10 +1524,15 @@
           "year": 2025,
           "week": 49,
           "cases": 4
+        },
+        {
+          "year": 2025,
+          "week": 50,
+          "cases": 4
         }
       ],
-      "currentYearTotal": 308,
-      "previousYearTotalToDate": 286
+      "currentYearTotal": 311,
+      "previousYearTotalToDate": 290
     },
     {
       "label": "Campylobacteriosis",
@@ -1752,6 +1782,11 @@
           "year": 2026,
           "week": 49,
           "cases": 766
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "cases": 838
         }
       ],
       "previousYear": [
@@ -1999,10 +2034,15 @@
           "year": 2025,
           "week": 49,
           "cases": 991
+        },
+        {
+          "year": 2025,
+          "week": 50,
+          "cases": 827
         }
       ],
-      "currentYearTotal": 43049,
-      "previousYearTotalToDate": 42029
+      "currentYearTotal": 43887,
+      "previousYearTotalToDate": 42856
     },
     {
       "label": "Cyclosporiasis",
@@ -2247,6 +2287,11 @@
           "year": 2026,
           "week": 49,
           "cases": 5
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "cases": 3
         }
       ],
       "previousYear": [
@@ -2474,10 +2519,15 @@
           "year": 2025,
           "week": 49,
           "cases": 4
+        },
+        {
+          "year": 2025,
+          "week": 50,
+          "cases": 2
         }
       ],
-      "currentYearTotal": 13397,
-      "previousYearTotalToDate": 1253
+      "currentYearTotal": 13400,
+      "previousYearTotalToDate": 1255
     },
     {
       "label": "Shigellosis",
@@ -2727,6 +2777,11 @@
           "year": 2026,
           "week": 49,
           "cases": 156
+        },
+        {
+          "year": 2026,
+          "week": 50,
+          "cases": 172
         }
       ],
       "previousYear": [
@@ -2974,10 +3029,15 @@
           "year": 2025,
           "week": 49,
           "cases": 181
+        },
+        {
+          "year": 2025,
+          "week": 50,
+          "cases": 125
         }
       ],
-      "currentYearTotal": 7974,
-      "previousYearTotalToDate": 7283
+      "currentYearTotal": 8146,
+      "previousYearTotalToDate": 7408
     }
   ]
 }
