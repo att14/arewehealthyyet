@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-25T12:24:04.907Z",
+  "generatedAt": "2026-12-25T18:22:08.424Z",
   "sources": {
     "cdc": {
       "ok": true,
-      "fetchedAt": "2026-12-25T12:24:04.912Z",
-      "lastSuccessAt": "2026-12-25T12:24:04.912Z",
+      "fetchedAt": "2026-12-25T18:22:08.427Z",
+      "lastSuccessAt": "2026-12-25T18:22:08.427Z",
       "error": null
     },
     "fda": {
-      "ok": true,
-      "fetchedAt": "2026-12-25T12:24:04.925Z",
+      "ok": false,
+      "fetchedAt": "2026-12-25T18:22:08.437Z",
       "lastSuccessAt": "2026-12-25T12:24:04.925Z",
-      "error": null
+      "error": "3 attempts failed for https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks: HTTP 401 from https://www.fda.gov/food/outbreaks-foodborne-illness/investigations-foodborne-illness-outbreaks"
     }
   },
   "outbreaks": [
@@ -9107,7 +9107,7 @@
         "Virginia"
       ],
       "firstSeen": "2026-10-20T12:36:00Z",
-      "lastSeen": "2026-12-25T12:24:04.907Z",
+      "lastSeen": "2026-12-25T18:22:08.424Z",
       "closedAt": "2026-12-16T18:20:25.354Z",
       "sourceUrl": "https://www.cdc.gov/salmonella/outbreaks/oysters-10-26/index.html",
       "advice": "Always follow the four steps to food safety to prevent getting sick from Salmonella.",
@@ -10890,7 +10890,7 @@
       "stateCount": 16,
       "states": [],
       "firstSeen": "2026-08-21T15:35:00Z",
-      "lastSeen": "2026-12-25T12:24:04.907Z",
+      "lastSeen": "2026-12-25T18:22:08.424Z",
       "closedAt": "2026-11-13T00:39:57.536Z",
       "sourceUrl": "https://www.cdc.gov/ecoli/outbreaks/alfalfa-sprouts-08-26/index.html",
       "advice": "Always follow the four steps to food safety to prevent getting sick from E.",
