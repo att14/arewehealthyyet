@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-30T18:22:40.214Z",
+  "generatedAt": "2026-12-31T00:35:39.507Z",
   "sources": {
     "nndss": {
       "ok": true,
-      "fetchedAt": "2026-12-30T18:22:40.236Z",
-      "lastSuccessAt": "2026-12-30T18:22:40.236Z",
+      "fetchedAt": "2026-12-31T00:35:39.523Z",
+      "lastSuccessAt": "2026-12-31T00:35:39.523Z",
       "error": null
     }
   },
@@ -262,6 +262,11 @@
           "year": 2026,
           "week": 50,
           "cases": 522
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "cases": 349
         }
       ],
       "previousYear": [
@@ -514,10 +519,15 @@
           "year": 2025,
           "week": 50,
           "cases": 363
+        },
+        {
+          "year": 2025,
+          "week": 51,
+          "cases": 381
         }
       ],
-      "currentYearTotal": 30497,
-      "previousYearTotalToDate": 25356
+      "currentYearTotal": 30846,
+      "previousYearTotalToDate": 25737
     },
     {
       "label": "Shiga toxin-producing Escherichia coli (STEC)",
@@ -772,6 +782,11 @@
           "year": 2026,
           "week": 50,
           "cases": 114
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "cases": 78
         }
       ],
       "previousYear": [
@@ -1024,10 +1039,15 @@
           "year": 2025,
           "week": 50,
           "cases": 118
+        },
+        {
+          "year": 2025,
+          "week": 51,
+          "cases": 151
         }
       ],
-      "currentYearTotal": 8379,
-      "previousYearTotalToDate": 7305
+      "currentYearTotal": 8457,
+      "previousYearTotalToDate": 7456
     },
     {
       "label": "Listeriosis, Confirmed",
@@ -1282,6 +1302,11 @@
           "year": 2026,
           "week": 50,
           "cases": 3
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "cases": 3
         }
       ],
       "previousYear": [
@@ -1529,10 +1554,15 @@
           "year": 2025,
           "week": 50,
           "cases": 4
+        },
+        {
+          "year": 2025,
+          "week": 51,
+          "cases": 7
         }
       ],
-      "currentYearTotal": 311,
-      "previousYearTotalToDate": 290
+      "currentYearTotal": 314,
+      "previousYearTotalToDate": 297
     },
     {
       "label": "Campylobacteriosis",
@@ -1787,6 +1817,11 @@
           "year": 2026,
           "week": 50,
           "cases": 838
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "cases": 546
         }
       ],
       "previousYear": [
@@ -2039,10 +2074,15 @@
           "year": 2025,
           "week": 50,
           "cases": 827
+        },
+        {
+          "year": 2025,
+          "week": 51,
+          "cases": 878
         }
       ],
-      "currentYearTotal": 43887,
-      "previousYearTotalToDate": 42856
+      "currentYearTotal": 44433,
+      "previousYearTotalToDate": 43734
     },
     {
       "label": "Cyclosporiasis",
@@ -2782,6 +2822,11 @@
           "year": 2026,
           "week": 50,
           "cases": 172
+        },
+        {
+          "year": 2026,
+          "week": 51,
+          "cases": 127
         }
       ],
       "previousYear": [
@@ -3034,10 +3079,15 @@
           "year": 2025,
           "week": 50,
           "cases": 125
+        },
+        {
+          "year": 2025,
+          "week": 51,
+          "cases": 145
         }
       ],
-      "currentYearTotal": 8146,
-      "previousYearTotalToDate": 7408
+      "currentYearTotal": 8273,
+      "previousYearTotalToDate": 7553
     }
   ]
 }
