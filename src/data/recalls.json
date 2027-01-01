@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-31T18:21:34.992Z",
+  "generatedAt": "2027-01-01T00:40:39.810Z",
   "sources": {
     "openfda": {
       "ok": true,
-      "fetchedAt": "2026-12-31T18:21:35.012Z",
-      "lastSuccessAt": "2026-12-31T18:21:35.012Z",
+      "fetchedAt": "2027-01-01T00:40:39.824Z",
+      "lastSuccessAt": "2027-01-01T00:40:39.824Z",
       "error": null
     },
     "fsis": {
       "ok": false,
-      "fetchedAt": "2026-12-31T18:21:35.014Z",
+      "fetchedAt": "2027-01-01T00:40:39.825Z",
       "lastSuccessAt": null,
       "error": "3 attempts failed for https://www.fsis.usda.gov/fsis/api/recall/v/1: HTTP 403 from https://www.fsis.usda.gov/fsis/api/recall/v/1"
     }
@@ -821,6 +821,48 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-1348-2026",
+      "source": "openfda",
+      "firm": "Taylor Fresh Foods Inc",
+      "product": "Spicy Pimento Cheese Dip. Ingredients: Sharp Cheddar Cheese *** Cream Cheese *** Piquillo Peppers *** Jalapeno Pepper, Mayonnaise *** Cayenne Pepper Sauce *** Dijon Mustard *** Granulated Garlic, Cayenne Pepper, Pimiento Peppers *** Net Wt: 10 oz. Keep Refrigerated. Distributed by: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223116448",
+      "reason": "Potential contamination with Salmonella.",
+      "classification": "Class I",
+      "foodRaw": "Spicy Pimento Cheese Dip. Ingredients: Sharp Cheddar Cheese *** Cream Cheese *** Piquillo Peppers *** Jalapeno Pepper, Mayonnaise *** Cayenne Pepper Sauce *** Dijon Mustard *** Granulated Garlic, Cayenne Pepper, Pimiento Peppers *** Net Wt: 10 oz. Keep Refrigerated. Distributed by: Taylor Farms Inc., Salinas, CA 93902. UPC: 030223116448",
+      "foodCategory": "Dairy",
+      "foodGroup": "Land Animals",
+      "states": [
+        "Alabama",
+        "Arkansas",
+        "Florida",
+        "Georgia",
+        "Illinois",
+        "Indiana",
+        "Kansas",
+        "Kentucky",
+        "Louisiana",
+        "Maine",
+        "Massachusetts",
+        "Michigan",
+        "Minnesota",
+        "Mississippi",
+        "Missouri",
+        "Nebraska",
+        "New Hampshire",
+        "New York",
+        "North Carolina",
+        "Ohio",
+        "Oklahoma",
+        "South Carolina",
+        "Tennessee",
+        "Texas",
+        "Vermont",
+        "West Virginia",
+        "Wisconsin"
+      ],
+      "date": "2026-09-23",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-1331-2026",
       "source": "openfda",
       "firm": "EURO FOODS GROUP USA NJ INC",
@@ -858,45 +900,6 @@
         "Texas"
       ],
       "date": "2026-09-09",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1258-2026",
-      "source": "openfda",
-      "firm": "H & U Inc. dba Sun Noodle",
-      "product": "Sura Tanmen Hot and Sour Flavor Premium Japanese Noodles & Soup Base. Retail package net wt. 15.4oz. Product is ramen noodle kit which contains noodles and Soba soup packet. Item #05410 retail package, UPC 085315054108 Item #05410.1 cardboard box (12 packages per case), UPC 085315054105 Product is Perishable Frozen or Refrigerated and made by Sun Noodle Hawaii 1933 Colburn Street, Honolulu, HI",
-      "reason": "Soba sauce packet, which contains bonito, sardine, and mackerel (fish), was packed into Sura Tanmen Hot and Sour Flavor ramen noodle package kit, but fish species are not declared on finished product label.",
-      "classification": "Class I",
-      "foodRaw": "Sura Tanmen Hot and Sour Flavor Premium Japanese Noodles & Soup Base. Retail package net wt. 15.4oz. Product is ramen noodle kit which contains noodles and Soba soup packet. Item #05410 retail package, UPC 085315054108 Item #05410.1 cardboard box (12 packages per case), UPC 085315054105 Product is Perishable Frozen or Refrigerated and made by Sun Noodle Hawaii 1933 Colburn Street, Honolulu, HI",
-      "foodCategory": "Grains-beans",
-      "foodGroup": "Plants",
-      "states": [
-        "Hawaii"
-      ],
-      "date": "2026-09-02",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1259-2026",
-      "source": "openfda",
-      "firm": "KHONG GUAN (HQ)",
-      "product": "Glutinous Rice Balls with Black Sesame Filling NET WT. 14.1 OZ (400 g) Product of China UPC: 6908791000053",
-      "reason": "Undeclared peanuts.",
-      "classification": "Class I",
-      "foodRaw": "Glutinous Rice Balls with Black Sesame Filling NET WT. 14.1 OZ (400 g) Product of China UPC: 6908791000053",
-      "foodCategory": "Nuts-seeds",
-      "foodGroup": "Plants",
-      "states": [
-        "Arizona",
-        "California",
-        "Colorado",
-        "Hawaii",
-        "New Jersey",
-        "Oregon",
-        "Texas",
-        "Washington"
-      ],
-      "date": "2026-09-02",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
@@ -989,6 +992,20 @@
       "foodRaw": "Huel Essential Vanilla Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290455",
       "foodCategory": null,
       "foodGroup": null,
+      "states": [],
+      "date": "2026-12-16",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
+      "id": "openfda-H-0287-2027",
+      "source": "openfda",
+      "firm": "HUEL INC",
+      "product": "Huel Essential Chocolate Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290479",
+      "reason": "wheat cross-contact contamination",
+      "classification": "Class II",
+      "foodRaw": "Huel Essential Chocolate Flavor nutritionally complete powdered food, 79.36oz bag containing 22 servings, UPC 5060925290479",
+      "foodCategory": "Oils-sugars",
+      "foodGroup": "Plants",
       "states": [],
       "date": "2026-12-16",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
@@ -1449,6 +1466,28 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-0121-2027",
+      "source": "openfda",
+      "firm": "El Ruisenor De Mexico, Inc.",
+      "product": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
+      "reason": "undeclared allergen ingredient (Wheat, Yellow #6, Soy)",
+      "classification": "Class II",
+      "foodRaw": "Fritura Lagrimita / Teardrop Wheat Snack; packed in a clear plastic 1lb, 5lb, 44lb unit sizes.",
+      "foodCategory": null,
+      "foodGroup": null,
+      "states": [
+        "California",
+        "Hawaii",
+        "Illinois",
+        "Kansas",
+        "Nevada",
+        "Oregon",
+        "Washington"
+      ],
+      "date": "2026-10-28",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-0094-2027",
       "source": "openfda",
       "firm": "Stewart's Shops Corp.",
@@ -1597,6 +1636,26 @@
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
+      "id": "openfda-H-1382-2026",
+      "source": "openfda",
+      "firm": "Buckhead Meat Company D.B.A. Trinity Seafood",
+      "product": "Buckhead, Tuna, 10lb cs, 12lb cs, 15lb cs, 3-5lb cs, Styrofoam container, Keep Refrigerated",
+      "reason": "The Firm was notified by NJ Department of Health of two samples collected from tuna with reported high levels of scombrotoxin.",
+      "classification": "Class II",
+      "foodRaw": "Buckhead, Tuna, 10lb cs, 12lb cs, 15lb cs, 3-5lb cs, Styrofoam container, Keep Refrigerated",
+      "foodCategory": "Fish",
+      "foodGroup": "Aquatic Animals",
+      "states": [
+        "Connecticut",
+        "Maryland",
+        "New Jersey",
+        "New York",
+        "Pennsylvania"
+      ],
+      "date": "2026-09-23",
+      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
+    },
+    {
       "id": "openfda-H-1327-2026",
       "source": "openfda",
       "firm": "Ukrop's Homestyle Foods LLC",
@@ -1628,71 +1687,6 @@
         "Pennsylvania"
       ],
       "date": "2026-09-09",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1278-2026",
-      "source": "openfda",
-      "firm": "Byron White Formulas, Inc.",
-      "product": "Byron White FORMULAS A-FNG Herbal Supplement 1.0 fl. oz./30 mL May Contain Nuts (Juglans nigra hull) Byron White Formulas Inc. 3315 Chanate Rd. Suite 1C Santa Rosa, CA 95404",
-      "reason": "Label does not declare walnuts in English",
-      "classification": "Class II",
-      "foodRaw": "Byron White FORMULAS A-FNG Herbal Supplement 1.0 fl. oz./30 mL May Contain Nuts (Juglans nigra hull) Byron White Formulas Inc. 3315 Chanate Rd. Suite 1C Santa Rosa, CA 95404",
-      "foodCategory": "Nuts-seeds",
-      "foodGroup": "Plants",
-      "states": [
-        "California"
-      ],
-      "date": "2026-09-02",
-      "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
-    },
-    {
-      "id": "openfda-H-1265-2026",
-      "source": "openfda",
-      "firm": "Dreyer's Grand Ice Cream Inc.",
-      "product": "Outshine Fruit Bar Watermelon, 6-Count 2.5 ounce with UPC 041548413624, packaged in paper outer cartons; individual fruit bars in plastic wrapper. Keep at 0F (-18C) or colder.",
-      "reason": "Foreign object: products may contain glass pieces",
-      "classification": "Class II",
-      "foodRaw": "Outshine Fruit Bar Watermelon, 6-Count 2.5 ounce with UPC 041548413624, packaged in paper outer cartons; individual fruit bars in plastic wrapper. Keep at 0F (-18C) or colder.",
-      "foodCategory": "Fruits",
-      "foodGroup": "Plants",
-      "states": [
-        "Alabama",
-        "Arizona",
-        "Arkansas",
-        "California",
-        "Colorado",
-        "Connecticut",
-        "Florida",
-        "Georgia",
-        "Idaho",
-        "Illinois",
-        "Iowa",
-        "Kansas",
-        "Louisiana",
-        "Maryland",
-        "Massachusetts",
-        "Michigan",
-        "Minnesota",
-        "Missouri",
-        "Nevada",
-        "New Hampshire",
-        "New Jersey",
-        "New York",
-        "North Carolina",
-        "North Dakota",
-        "Ohio",
-        "Pennsylvania",
-        "Puerto Rico",
-        "Tennessee",
-        "Texas",
-        "U.S. Virgin Islands",
-        "Utah",
-        "Virginia",
-        "Washington",
-        "Wisconsin"
-      ],
-      "date": "2026-09-02",
       "sourceUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts"
     },
     {
